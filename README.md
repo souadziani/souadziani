@@ -15,7 +15,6 @@
 | Project | What it shows |
 |---|---|
 | [Telco Churn Prediction](https://github.com/souadziani/telco-churn-prediction) | Classification, imbalanced data, recall-driven model tuning |
-| [Yelp SQL Analysis](https://github.com/souadziani/yelp-sql-analysis) | SQL analysis on a multi-table dataset + Power BI dashboard *(in progress)* |
 | [Real Estate Price Prediction](https://github.com/souadziani/real-estate-price-prediction) | End-to-end ML: from open data to an API *(in progress)* |
 
 ## 📫 Contact
